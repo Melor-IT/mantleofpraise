@@ -2,10 +2,10 @@ import { notFound } from 'next/navigation';
 import '../../style/globals.css';
 import '../../style/main.css';
 import { locales, messages } from '../../lib/site';
-import SiteShell from '../../components/SiteShell';
+import SiteShell from '../../components/fix/SiteShell';
 import { siteUrl } from '../../lib/site';
 import { getDonationQr } from '../../lib/donationQr';
-import OrganizationData from '../../components/system/OrganizationData';
+import OrganizationData from '../../components/static/OrganizationData';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

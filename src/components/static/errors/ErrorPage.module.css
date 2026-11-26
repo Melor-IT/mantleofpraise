@@ -1,0 +1,107 @@
+.document {
+  margin: 0;
+  background: #fafafa;
+}
+
+.screen {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  min-height: 70svh;
+  padding: clamp(3rem, 8vw, 6rem) 1.25rem;
+  background: linear-gradient(145deg, #fbf6e7, #fafafa 60%, #f4edf5);
+  color: #432046;
+  font-family: var(--font-family-body, Arial, sans-serif);
+  text-align: center;
+}
+
+.screen[dir='rtl'] {
+  font-family: var(--font-family-fa, Tahoma, sans-serif);
+}
+
+.standalone {
+  min-height: 100svh;
+}
+
+.content {
+  width: 100%;
+  max-width: 34rem;
+}
+
+.brand {
+  display: inline-block;
+}
+
+.brand img {
+  display: block;
+  object-fit: contain;
+}
+
+.status {
+  margin: 1.5rem 0 0.75rem;
+  color: #631969;
+  font-size: clamp(4.5rem, 14vw, 7rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.screen h1 {
+  margin: 0 0 1rem;
+  font-family: inherit;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.description {
+  margin: 0;
+  color: #684a6b;
+  font-size: 1.0625rem;
+  line-height: 1.9;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.actions a,
+.actions button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: 0.75rem 1.5rem;
+  border: 0.0625rem solid #631969;
+  border-radius: 0.75rem;
+  background: #631969;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.actions button + a {
+  background: transparent;
+  color: #631969;
+}
+
+.actions a:hover,
+.actions button:hover {
+  border-color: #432046;
+  background: #432046;
+  color: #fff;
+}
+
+.screen a:focus-visible,
+.screen button:focus-visible {
+  outline: 0.1875rem solid #d4aa42;
+  outline-offset: 0.25rem;
+}

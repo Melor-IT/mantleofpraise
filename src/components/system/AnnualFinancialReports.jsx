@@ -1,8 +1,8 @@
 import { createIntl } from 'react-intl/server';
 import { messages } from '../../lib/site';
 import { getAnnualFinancialReports } from '../../lib/financialReports';
-import Paisley from './Paisley';
-import FinancialReportModal from './FinancialReportModal';
+import Paisley from '../static/Paisley';
+import FinancialReportModal from '../static/FinancialReportModal';
 
 export default async function AnnualFinancialReports({ locale = 'en' }) {
   const { formatMessage } = createIntl({ locale, messages: messages[locale] });

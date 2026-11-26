@@ -1,7 +1,10 @@
 const nextConfig = {
   output: 'export',
   trailingSlash: true,
-  poweredByHeader: false
+  poweredByHeader: false,
+  experimental: {
+    globalNotFound: true
+  }
 };
 
 module.exports = nextConfig;

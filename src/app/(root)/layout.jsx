@@ -1,7 +1,7 @@
 import '../../style/globals.css';
 import '../../style/main.css';
 import { siteUrl } from '../../lib/site';
-import OrganizationData from '../../components/system/OrganizationData';
+import OrganizationData from '../../components/static/OrganizationData';
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

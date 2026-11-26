@@ -1,4 +1,4 @@
-import Paisley from './Paisley';
+import Paisley from '../static/Paisley';
 
 export default function Lead({ title, description, members, className = 'primary' }) {
   return (

@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 import { useIntl } from 'react-intl';
 import { useEffect, useRef, useState } from 'react';
 import { pathFor } from '../../lib/site';
-import DonationButton from '../system/DonationButton';
+import DonationButton from '../static/DonationButton';
 
 const menuItems = [
   { to: '/', id: 'home', defaultMessage: 'Home' },

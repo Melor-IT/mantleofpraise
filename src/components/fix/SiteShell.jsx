@@ -1,8 +1,8 @@
 'use client';
 import { IntlProvider } from 'react-intl';
-import Header from './fixed/Header';
-import Footer from './fixed/Footer';
-import DonationProvider from './system/DonationDialog';
+import Header from './Header';
+import Footer from './Footer';
+import DonationProvider from '../static/DonationDialog';
 
 export default function SiteShell({ locale, messages, children, donationQr }) {
   const direction = locale === 'fa' ? 'rtl' : 'ltr';

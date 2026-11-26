@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { createIntl } from 'react-intl/server';
 import Hero from '../../../components/system/Hero';
 import Lead from '../../../components/system/Lead';
-import Partners from '../../../components/fixed/Partners';
+import Partners from '../../../components/system/Partners';
 import { messages, pageMetadata } from '../../../lib/site';
 
 const leadershipTeam = [
@@ -45,14 +45,14 @@ const supervisoryTeam = [
     nameId: 'andre',
     defaultName: 'Pastor Andre Apistola'
   },
-  {
-    img: '/images/kazem.jpg',
-    alt: 'Kazem Dehghanie',
-    nameId: 'Kazem',
-    defaultName: 'Kazem Dehghanie',
-    roleId: 'churchPastor',
-    defaultRole: 'Church Pastor'
-  }
+  // {
+  //   img: '/images/kazem.jpg',
+  //   alt: 'Kazem Dehghanie',
+  //   nameId: 'Kazem',
+  //   defaultName: 'Kazem Dehghanie',
+  //   roleId: 'churchPastor',
+  //   defaultRole: 'Church Pastor'
+  // }
 ];
 
 export async function generateMetadata({ params }) {

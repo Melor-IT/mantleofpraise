@@ -1,6 +1,6 @@
 import { useIntl } from 'react-intl';
 import { donation } from '../../data/donation';
-import Paisley from '../system/Paisley';
+import Paisley from '../static/Paisley';
 
 const Footer = () => {
   const { formatMessage, locale } = useIntl();

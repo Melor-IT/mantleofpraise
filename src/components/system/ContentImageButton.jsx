@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import Paisley from './Paisley';
+import Paisley from '../static/Paisley';
 
 export default function ContentImageButton({
   title,

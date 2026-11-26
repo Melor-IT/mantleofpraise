@@ -1,5 +1,5 @@
-import BackgroundImage from './BackgroundImage';
-import Paisley from './Paisley';
+import BackgroundImage from '../static/BackgroundImage';
+import Paisley from '../static/Paisley';
 
 export default function GridSteps({ id, title, description, backgroundImage, steps }) {
   return (
